@@ -14,8 +14,9 @@ Welcome to Project Saraswati! 😄
 * JSON data to CSV - Mariya
 * Decide on Data Workflow - Vien, Mariya, Kavya
 * Add Data Headers to Wiki - Vien
-* Wiki - Kacey
+* ~~Create Unique ID for each hospital - Kavya, Kacey~~
+* ~~Wiki - Kacey~~
 * Research Terraform - Kacey
-* Download Data to S3 - Kacey & Kellyn
+* Download Data to S3 - Kacey & Kellyn (RI completed, waiting for green light for the rest)
 * Website - Kellyn & Kacey
-* Housekeeping - Erynn & Kellyn
+* ~~Housekeeping - Erynn & Kellyn~~
