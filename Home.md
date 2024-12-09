@@ -15,5 +15,7 @@ Welcome to Project Saraswati! 😄
 * Decide on Data Workflow - Vien, Mariya, Kavya
 * Add Data Headers to Wiki - Vien
 * Wiki - Kacey
-* Website - Kellyn
-* Housekeeping - Erynn
+* Research Terraform - Kacey
+* Download Data to S3 - Kacey & Kellyn
+* Website - Kellyn & Kacey
+* Housekeeping - Erynn & Kellyn
