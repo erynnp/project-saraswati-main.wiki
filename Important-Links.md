@@ -1,5 +1,3 @@
-## Important Links
-
 [AWS S3 Bucket](https://us-west-1.console.aws.amazon.com/s3/buckets/gdi-emme-data-hospital?region=us-west-1&bucketType=general&tab=objects) - Storage of Raw Data Files - _Ask for Credentials in Slack!_
 
 [US Hospitals Google Sheet](https://docs.google.com/spreadsheets/d/1Aq_ymBY4T5nuLAl4rDQ01QDJVqmtgF74lYAUY53nRPQ/) - Provides a Comprehensive List of US Hospitals
