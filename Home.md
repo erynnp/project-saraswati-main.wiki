@@ -12,6 +12,8 @@ Welcome to Project Saraswati! 😄
 * Analyze more data to better determine necessary file headers - Vien, Mariya, Kavya
 * Will start with Top 10 Most Common Plans and determine a Minimum - Maximum Range - Kavya
 * JSON data to CSV - Mariya
+* Decide on Data Workflow - Vien, Mariya, Kavya
+* Add Data Headers to Wiki - Vien
 * Wiki - Kacey
 * Website - Kellyn
 * Housekeeping - Erynn
