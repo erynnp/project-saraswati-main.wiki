@@ -13,3 +13,5 @@ Welcome to Project Saraswati! 😄
 * Will start with Top 10 Most Common Plans and determine a Minimum - Maximum Range - Kavya
 * JSON data to CSV - Mariya
 * Wiki - Kacey
+* Website - Kellyn
+* Housekeeping - Erynn
