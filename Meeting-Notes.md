@@ -1,0 +1,1 @@
+[11.23.24 - Project Saraswati Kickoff](https://docs.google.com/document/d/1LoZC8_wXmNO3sE0RYnKQABb_oCxhzECwS5_kFtkxwuE/edit?usp=sharing)
