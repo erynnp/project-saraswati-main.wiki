@@ -1,4 +1,5 @@
 Welcome to Project Saraswati! 😄 
+
 `Our Goal:` To Empower Medical Decisions via Data
 
 `Next Meeting:` Data Team - 12/13/24 - 11 AM EST
