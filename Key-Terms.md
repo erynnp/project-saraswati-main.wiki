@@ -1,4 +1,4 @@
-`Key Terms & Resources to Get a Better Understanding`
+`Key Terms & Resources`
 * [CPT Code](https://www.aapc.com/codes/cpt-codes-range/) - Standardized Procedure Code
 * [RC Code](https://eohhs.ri.gov/providers-partners/provider-manuals-guidelines/medicaid-provider-manual/hospital/revenue-codes) - Detailed Description of Location of Procedure (ie. right artery) - often added onto the CPT code
 * [CDM Code](https://www.aapc.com/blog/44984-charge-description-master-use-it-to-optimize-revenue/?srsltid=AfmBOoqHiyXYWyv4T2lN6E95ZWgbJG6DN0WIb7SXWa2TyWtZJe5LXmnJ) - Chronic Disease Code (ie. Congestive Heart Failure, Diabetes, etc.)
