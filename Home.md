@@ -32,7 +32,7 @@ Action Plan
 * Decide on Data Workflow - Vien, Mariya, Kavya
 * Add Data Headers to Wiki - Vien
 * ~~Create Unique ID for each hospital - Kavya, Kacey~~
-* ~~Wiki - Kacey~~
+* ~~Create Wiki - Kacey~~
 * Research Terraform - Kacey
 * Download Data to S3 - Kacey & Kellyn (RI completed, waiting for green light for the rest)
 * Website - Kellyn & Kacey
