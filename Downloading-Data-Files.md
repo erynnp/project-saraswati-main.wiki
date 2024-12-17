@@ -12,6 +12,7 @@
 ![Hospital Price Files Finder Link](https://github.com/erynnp/project-saraswati-main/blob/main/assets/hospitalfiles.PNG)
 
 1.3 Choose State
+![Choose a state](https://github.com/erynnp/project-saraswati-main/blob/main/assets/selectState.PNG)
 
 1.4 The state should be named in the search column (ie. IL) with the number of total files on the site for that state (ie. 208 results)
 ![State and Number of Files](https://github.com/erynnp/project-saraswati-main/blob/main/assets/stateNresults.PNG)
