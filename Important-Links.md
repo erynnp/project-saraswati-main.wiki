@@ -1,4 +1,4 @@
-[Patient Rights Advocates](https://hospitalpricingfiles.org/) - Organization advocating for Transparent Pricing Files w/ Centralized Files
+[Patient Rights Advocates](https://hospitalpricingfiles.org/) - Organization advocating for Transparent Pricing Files who happen to have the majority of the Centralized Files
 
 [Vien's AWS S3 Bucket](https://us-west-1.console.aws.amazon.com/s3/buckets/gdi-emme-data-hospital?region=us-west-1&bucketType=general&tab=objects) - Storage of Raw Data Files - _Ask for Credentials in Slack!_ - will be replaced soon
 
