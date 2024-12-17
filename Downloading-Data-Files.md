@@ -16,6 +16,7 @@
 1.4 The state should be named in the search column (ie. IL) with the number of total files on the site for that state (ie. 208 results)
 ![State and Number of Files](https://ibb.co/0Z9YZJy)
 
+
 ## 2.0 Downloading and Storing Files
 2.1 Hospitals w/o Files
 
