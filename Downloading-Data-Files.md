@@ -20,7 +20,6 @@
 ## 2.0 Downloading and Storing Files
 2.1 Hospitals w/o Files
 
-
 2.2 Hospitals w/ File & w/ CCN - Name file with CCN for now
 ![Name File with CCN](https://ibb.co/34NbLsj)
 
