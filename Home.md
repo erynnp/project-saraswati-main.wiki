@@ -9,7 +9,6 @@ Welcome to Project Saraswati! 😄
 
 
 `Action Items`
-Action Plan
 * Kacey will pull down files that aren't on the hospital transparency list (RI, WA) to s3
 * Vien will grab first 5 lines from RI and WA data (putting metadata it into a list)
 * Vien, Kavya, Kacey - learn more about Terraform to download files then upload to s3
