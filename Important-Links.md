@@ -1,6 +1,6 @@
 [Patient Rights Advocates](https://hospitalpricingfiles.org/) - Organization advocating for Transparent Pricing Files w/ Centralized Files
 
-[AWS S3 Bucket](https://us-west-1.console.aws.amazon.com/s3/buckets/gdi-emme-data-hospital?region=us-west-1&bucketType=general&tab=objects) - Storage of Raw Data Files - _Ask for Credentials in Slack!_
+[Vien's AWS S3 Bucket](https://us-west-1.console.aws.amazon.com/s3/buckets/gdi-emme-data-hospital?region=us-west-1&bucketType=general&tab=objects) - Storage of Raw Data Files - _Ask for Credentials in Slack!_ - will be replaced soon
 
 [US Hospitals Google Sheet](https://docs.google.com/spreadsheets/d/1Aq_ymBY4T5nuLAl4rDQ01QDJVqmtgF74lYAUY53nRPQ/) - Provides a Comprehensive List of US Hospitals
 * CCN ID
