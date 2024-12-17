@@ -12,7 +12,8 @@
 ![Hospital Price Files Finder Link](https://github.com/erynnp/project-saraswati-main/blob/main/assets/hospitalfiles.PNG)
 
 1.3 Choose State
-![Choose a state](https://github.com/erynnp/project-saraswati-main/blob/main/assets/selectState.PNG)
+
+![Choose a state|width=50](https://github.com/erynnp/project-saraswati-main/blob/main/assets/selectState.PNG)
 
 1.4 The state should be named in the search column (ie. IL) with the number of total files on the site for that state (ie. 208 results)
 ![State and Number of Files](https://github.com/erynnp/project-saraswati-main/blob/main/assets/stateNresults.PNG)
@@ -30,5 +31,6 @@
 
 
 ## 3.0 Update US Hospitals Spreadsheet
-// Coming Soon - will add once we have the Emme S3
-// Will update all of the file names with Unique ID before uploading
+`// Coming Soon - will add once we have the Emme S3`
+
+`// Will update all of the file names with Unique ID before uploading`
