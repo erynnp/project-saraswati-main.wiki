@@ -13,7 +13,7 @@ Welcome to Project Saraswati! 😄
 * Vien will grab first 5 lines from RI and WA data (putting metadata it into a list)
 * Vien, Kavya, Kacey - learn more about Terraform to download files then upload to s3
 * Vien, Kavya, Kacey - learn more about ec2 to s3 file transfer
-* Mariya will share code for extractions she created in python to parse data
+* ~~Mariya will share code for extractions she created in python to parse data~~
 * ~~Mariya will share insurance plan name list~~
 * Kacey will move wiki to organization's github repo
 * Kavya will gather information about pulling data based on factors not code related
