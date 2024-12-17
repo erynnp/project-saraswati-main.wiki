@@ -1,7 +1,8 @@
 `Current underlying assumptions:`
 
-* Storing files locally - waiting for Emme s3 bucket
+* Storing files locally (waiting for Emme s3 Bucket)
 * Renaming files during download (getting a prompt on where to save and what to name the file when you click the download file link)
+* Will add file links to Hospital List Spreadsheet after uploading to Emme s3 Bucket
 
 
 ## 1.0 Start Here
