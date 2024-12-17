@@ -18,7 +18,8 @@
 
 
 ## 2.0 Downloading and Storing Files
-2.1 Hospitals w/o Files
+2.1 Hospitals w/o Files - When there is no MRF (Machine Readable File), click details, go to the hospital site, and try to find the files manually
+![Find Files](https://github.com/erynnp/project-saraswati-main/blob/main/assets/noMRF.PNG)
 
 2.2 Hospitals w/ File & w/ CCN - Name file with CCN for now
 ![Name File with CCN](https://github.com/erynnp/project-saraswati-main/blob/main/assets/withCCN.PNG)
