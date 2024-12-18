@@ -6,7 +6,8 @@
 
 
 ## 1.0 Start Here
-1.1 Choose a state to start with from [Data Extraction State List Assignments] **TAB 2** (https://docs.google.com/spreadsheets/d/1Aq_ymBY4T5nuLAl4rDQ01QDJVqmtgF74lYAUY53nRPQ/edit?usp=sharing) - please fill out the row
+1.1 Choose a state to start with from [Data Extraction State List Assignments] **TAB 2** (https://docs.google.com/spreadsheets/d/1Aq_ymBY4T5nuLAl4rDQ01QDJVqmtgF74lYAUY53nRPQ/edit?usp=sharing) - please fill out the row highlighted below
+![Data Extraction State List|width=50](https://github.com/erynnp/project-saraswati-main/blob/main/assets/stateExtractionList.PNG)
 
 1.2 Visit [Patient Rights Advocates site](https://hospitalpricingfiles.org/) - Navigate to Hospital Price Tools => Hospital Price Files Finder
 ![Hospital Price Files Finder Link](https://github.com/erynnp/project-saraswati-main/blob/main/assets/hospitalfiles.PNG)
