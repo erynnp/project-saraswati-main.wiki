@@ -6,7 +6,7 @@
 
 
 ## 1.0 Start Here
-1.1 Choose an available state to start with from [Data Extraction State List Assignments] **TAB 2** (https://docs.google.com/spreadsheets/d/1Aq_ymBY4T5nuLAl4rDQ01QDJVqmtgF74lYAUY53nRPQ/edit?usp=sharing)
+1.1 Choose an available state to start with from [Data Extraction State List Assignments](https://docs.google.com/spreadsheets/d/1Aq_ymBY4T5nuLAl4rDQ01QDJVqmtgF74lYAUY53nRPQ/edit?usp=sharing) **TAB 2** 
 
 **Please fill out the row highlighted below**
 ![Data Extraction State List|width=50](https://github.com/erynnp/project-saraswati-main/blob/main/assets/stateExtractionList.PNG)
